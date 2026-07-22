@@ -3,23 +3,72 @@
 <head>
     <meta charset="UTF-8">
     <title>Исследователь Танаха</title>
+    <style>
+        /* Здесь мы наводим красоту */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f6f9; /* Светло-серый приятный фон */
+            color: #2c3e50; /* Темно-синий текст */
+            text-align: center;
+            padding-top: 50px;
+        }
+
+        h1 {
+            font-size: 36px;
+            margin-bottom: 5px;
+        }
+
+        p {
+            font-size: 18px;
+            color: #7f8c8d;
+            margin-bottom: 40px;
+        }
+
+        /* Контейнер для кнопок, чтобы они стояли ровно в столбик */
+        .menu-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 15px; /* Расстояние между кнопками */
+        }
+
+        /* Внешний вид самих кнопок */
+        .menu-btn {
+            font-size: 18px;
+            padding: 15px 20px;
+            width: 320px;
+            border: none;
+            border-radius: 10px; /* Закругленные углы */
+            background-color: #ffffff; /* Белые кнопки */
+            color: #2c3e50;
+            font-weight: bold;
+            cursor: pointer;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05); /* Легкая тень */
+            transition: all 0.3s ease; /* Плавная анимация */
+        }
+
+        /* Что происходит при наведении мышки на кнопку */
+        .menu-btn:hover {
+            background-color: #3498db; /* Кнопка становится синей */
+            color: #ffffff; /* Текст становится белым */
+            transform: translateY(-2px); /* Кнопка чуть приподнимается */
+            box-shadow: 0 6px 12px rgba(0,0,0,0.1); /* Тень становится больше */
+        }
+    </style>
 </head>
 <body>
 
-    <center>
-        <h1>========================================</h1>
-        <h1>Исследователь Танаха</h1>
-        <h1>========================================</h1>
-        
-        <br><br>
-
-        <button style="font-size: 20px; margin: 10px; padding: 10px 20px;">📖 Читать Танах</button><br>
-        <button style="font-size: 20px; margin: 10px; padding: 10px 20px;">🔍 Исследование слова</button><br>
-        <button style="font-size: 20px; margin: 10px; padding: 10px 20px;">🌳 Корни</button><br>
-        <button style="font-size: 20px; margin: 10px; padding: 10px 20px;">📚 Текстология</button><br>
-        <button style="font-size: 20px; margin: 10px; padding: 10px 20px;">✍️ Мои заметки</button><br>
-        <button style="font-size: 20px; margin: 10px; padding: 10px 20px;">🎓 Обучение</button>
-    </center>
+    <h1>Исследователь Танаха</h1>
+    <p>Выберите раздел для работы</p>
+    
+    <div class="menu-container">
+        <button class="menu-btn">📖 Читать Танах</button>
+        <button class="menu-btn">🔍 Исследование слова</button>
+        <button class="menu-btn">🌳 Корни</button>
+        <button class="menu-btn">📚 Текстология</button>
+        <button class="menu-btn">✍️ Мои заметки</button>
+        <button class="menu-btn">🎓 Обучение</button>
+    </div>
 
 </body>
 </html>
